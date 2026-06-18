@@ -1,0 +1,6 @@
+{
+  "name": "AI Interviewer",
+  "description": "Evaluate and practice your communication, confidence, clarity, speed, tone, and accuracy with AI-powered audio transcripts, radar charts, and downloadable PDF reports.",
+  "requestFramePermissions": ["microphone", "camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
